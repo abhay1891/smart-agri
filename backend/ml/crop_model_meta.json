@@ -1,0 +1,238 @@
+{
+  "accuracy": 96.1,
+  "n_classes": 22,
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "features": [
+    "n",
+    "p",
+    "k",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "n_samples": 2200,
+  "crop_info": {
+    "rice": {
+      "icon": "\ud83c\udf3e",
+      "season": "Kharif (Monsoon)",
+      "duration": "120-150 days",
+      "water_need": "High",
+      "tip": "Requires waterlogged conditions. Best grown in monsoon season with standing water.",
+      "market_demand": "Very High",
+      "ideal_soil": "Clay / Loamy"
+    },
+    "maize": {
+      "icon": "\ud83c\udf3d",
+      "season": "Kharif / Rabi",
+      "duration": "80-110 days",
+      "water_need": "Moderate",
+      "tip": "Well-drained soil is key. Highly responsive to fertilizers and irrigation.",
+      "market_demand": "High",
+      "ideal_soil": "Loamy / Sandy Loam"
+    },
+    "chickpea": {
+      "icon": "\ud83e\uded8",
+      "season": "Rabi (Winter)",
+      "duration": "90-120 days",
+      "water_need": "Low",
+      "tip": "Drought-tolerant pulse crop. Fixes nitrogen in soil, improving fertility.",
+      "market_demand": "High",
+      "ideal_soil": "Loamy / Sandy"
+    },
+    "kidneybeans": {
+      "icon": "\ud83e\uded8",
+      "season": "Kharif",
+      "duration": "90-120 days",
+      "water_need": "Moderate",
+      "tip": "Needs well-drained fertile soil. Sensitive to waterlogging.",
+      "market_demand": "Moderate",
+      "ideal_soil": "Loamy"
+    },
+    "pigeonpeas": {
+      "icon": "\ud83e\udedb",
+      "season": "Kharif",
+      "duration": "150-180 days",
+      "water_need": "Low",
+      "tip": "Deep-rooted crop, excellent for intercropping. Fixes atmospheric nitrogen.",
+      "market_demand": "High",
+      "ideal_soil": "Loamy / Sandy Loam"
+    },
+    "mothbeans": {
+      "icon": "\ud83e\uded8",
+      "season": "Kharif",
+      "duration": "60-90 days",
+      "water_need": "Very Low",
+      "tip": "Extremely drought-tolerant. Thrives in arid regions with minimal water.",
+      "market_demand": "Moderate",
+      "ideal_soil": "Sandy / Sandy Loam"
+    },
+    "mungbean": {
+      "icon": "\ud83e\udedb",
+      "season": "Kharif / Summer",
+      "duration": "60-75 days",
+      "water_need": "Low",
+      "tip": "Short duration crop, ideal for crop rotation. Enriches soil with nitrogen.",
+      "market_demand": "High",
+      "ideal_soil": "Loamy / Sandy Loam"
+    },
+    "blackgram": {
+      "icon": "\ud83e\uded8",
+      "season": "Kharif",
+      "duration": "70-90 days",
+      "water_need": "Low",
+      "tip": "Versatile pulse crop. Can tolerate partial shade and varied soil types.",
+      "market_demand": "High",
+      "ideal_soil": "Loamy / Clay Loam"
+    },
+    "lentil": {
+      "icon": "\ud83e\uded8",
+      "season": "Rabi (Winter)",
+      "duration": "100-120 days",
+      "water_need": "Low",
+      "tip": "Cool-season crop that fixes nitrogen. Excellent source of plant protein.",
+      "market_demand": "High",
+      "ideal_soil": "Loamy / Sandy Loam"
+    },
+    "pomegranate": {
+      "icon": "\ud83c\udf4e",
+      "season": "Perennial",
+      "duration": "5-7 months (fruit)",
+      "water_need": "Moderate",
+      "tip": "Drought-tolerant once established. Can produce fruit for 25+ years.",
+      "market_demand": "High",
+      "ideal_soil": "Well-drained Loamy"
+    },
+    "banana": {
+      "icon": "\ud83c\udf4c",
+      "season": "Year-round",
+      "duration": "10-12 months",
+      "water_need": "High",
+      "tip": "Requires consistent moisture and warm temperatures. Very profitable crop.",
+      "market_demand": "Very High",
+      "ideal_soil": "Rich Loamy"
+    },
+    "mango": {
+      "icon": "\ud83e\udd6d",
+      "season": "Perennial (Summer fruit)",
+      "duration": "3-6 months (fruit)",
+      "water_need": "Moderate",
+      "tip": "King of fruits. Trees can live 100+ years and produce fruit annually.",
+      "market_demand": "Very High",
+      "ideal_soil": "Deep Loamy"
+    },
+    "grapes": {
+      "icon": "\ud83c\udf47",
+      "season": "Perennial",
+      "duration": "4-5 months (harvest)",
+      "water_need": "Moderate",
+      "tip": "Needs trellising. Excellent for wine, juice, raisins, and fresh consumption.",
+      "market_demand": "High",
+      "ideal_soil": "Well-drained Sandy Loam"
+    },
+    "watermelon": {
+      "icon": "\ud83c\udf49",
+      "season": "Summer",
+      "duration": "80-110 days",
+      "water_need": "Moderate",
+      "tip": "Needs warm weather and plenty of space. Sandy loam gives best sweetness.",
+      "market_demand": "High",
+      "ideal_soil": "Sandy Loam"
+    },
+    "muskmelon": {
+      "icon": "\ud83c\udf48",
+      "season": "Summer",
+      "duration": "70-90 days",
+      "water_need": "Moderate",
+      "tip": "Warm-season crop. Reduce watering near harvest for sweeter fruit.",
+      "market_demand": "Moderate",
+      "ideal_soil": "Sandy Loam"
+    },
+    "apple": {
+      "icon": "\ud83c\udf4e",
+      "season": "Perennial (Autumn)",
+      "duration": "5-8 months",
+      "water_need": "Moderate",
+      "tip": "Requires chilling hours. Best in cool mountainous regions.",
+      "market_demand": "Very High",
+      "ideal_soil": "Well-drained Loamy"
+    },
+    "orange": {
+      "icon": "\ud83c\udf4a",
+      "season": "Perennial",
+      "duration": "7-12 months",
+      "water_need": "Moderate",
+      "tip": "Citrus fruit that needs warm subtropical climate. Rich in Vitamin C.",
+      "market_demand": "Very High",
+      "ideal_soil": "Sandy Loam"
+    },
+    "papaya": {
+      "icon": "\ud83c\udf48",
+      "season": "Year-round",
+      "duration": "9-11 months",
+      "water_need": "Moderate",
+      "tip": "Fast-growing tropical fruit. Cannot tolerate frost or waterlogging.",
+      "market_demand": "Moderate",
+      "ideal_soil": "Rich Loamy"
+    },
+    "coconut": {
+      "icon": "\ud83e\udd65",
+      "season": "Perennial",
+      "duration": "Year-round harvest",
+      "water_need": "High",
+      "tip": "Tree of life \u2014 every part is useful. Needs coastal/tropical climate.",
+      "market_demand": "Very High",
+      "ideal_soil": "Sandy / Laterite"
+    },
+    "cotton": {
+      "icon": "\u2601\ufe0f",
+      "season": "Kharif",
+      "duration": "150-180 days",
+      "water_need": "Moderate",
+      "tip": "Cash crop. Needs long frost-free season with dry conditions at maturity.",
+      "market_demand": "Very High",
+      "ideal_soil": "Black / Loamy"
+    },
+    "jute": {
+      "icon": "\ud83c\udf3f",
+      "season": "Kharif (Monsoon)",
+      "duration": "100-120 days",
+      "water_need": "High",
+      "tip": "Golden fibre. Requires warm, humid climate with plenty of rainfall.",
+      "market_demand": "Moderate",
+      "ideal_soil": "Alluvial / Loamy"
+    },
+    "coffee": {
+      "icon": "\u2615",
+      "season": "Perennial",
+      "duration": "8-11 months (cherry)",
+      "water_need": "Moderate",
+      "tip": "Shade-grown coffee produces premium quality. Needs altitude and rainfall.",
+      "market_demand": "Very High",
+      "ideal_soil": "Volcanic / Red Loamy"
+    }
+  }
+}
