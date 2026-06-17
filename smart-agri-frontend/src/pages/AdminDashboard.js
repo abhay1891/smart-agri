@@ -3,9 +3,9 @@ import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
     FaUserShield, FaUsers, FaChartLine, FaServer, FaBug,
-    FaSeedling, FaArrowLeft, FaExclamationTriangle, FaCheckCircle,
+    FaSeedling, FaArrowLeft,
     FaTrash, FaBan, FaUnlock,
-    FaCloudSun, FaThermometerHalf, FaTint, FaMapMarkerAlt, FaClock
+    FaThermometerHalf, FaTint, FaMapMarkerAlt, FaClock
 } from "react-icons/fa";
 import axios from "axios";
 

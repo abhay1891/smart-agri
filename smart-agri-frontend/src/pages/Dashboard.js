@@ -1,11 +1,11 @@
 import { useEffect, useState, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import {
     FaSeedling, FaBug, FaWifi, FaCloudSun, FaThermometerHalf,
     FaTint, FaWind, FaSignOutAlt, FaLeaf, FaChartBar,
     FaExclamationTriangle, FaCheckCircle, FaInfoCircle,
-    FaArrowUp, FaArrowDown, FaClock, FaSun, FaCloudRain
+    FaArrowUp, FaArrowDown, FaClock, FaCloudRain
 } from "react-icons/fa";
 import axios from "axios";
 

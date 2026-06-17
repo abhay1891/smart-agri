@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import {
     FaSeedling, FaChartBar, FaArrowLeft, FaBug,
-    FaUpload, FaCamera, FaTimes, FaLeaf,
+    FaUpload, FaTimes, FaLeaf,
     FaExclamationTriangle, FaCheckCircle, FaInfoCircle, FaCloudSun
 } from "react-icons/fa";
 import axios from "axios";

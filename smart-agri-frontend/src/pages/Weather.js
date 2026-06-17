@@ -20,12 +20,7 @@ const fadeUp = {
     }),
 };
 
-function getGreeting() {
-    const h = new Date().getHours();
-    if (h < 12) return "Good morning";
-    if (h < 17) return "Good afternoon";
-    return "Good evening";
-}
+
 
 function getWeatherGradient(weatherMain) {
     switch (weatherMain?.toLowerCase()) {
@@ -102,7 +97,6 @@ function Weather() {
     const [city, setCity] = useState("");
     const [cityInput, setCityInput] = useState("");
     const [weatherError, setWeatherError] = useState("");
-    const [activeTab, setActiveTab] = useState("overview");
     const [hoveredDay, setHoveredDay] = useState(null);
 
     useEffect(() => {
